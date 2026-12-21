@@ -2,7 +2,10 @@
 
 
 # Smart Vision Technology Quality Control(Flipkart Grid 6.0) 🚀
-First Runner Up at Flipkart Grid 6.0
+
+## First Runner Up at Flipkart Grid 6.0
+
+
 **Team Name:** dubeyajitesh07  
 **Track Name:** Robotics Challenge  
 **College/University:** Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai  
