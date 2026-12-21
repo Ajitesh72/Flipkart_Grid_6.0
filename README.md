@@ -6,7 +6,7 @@
 ## First Runner Up at Flipkart Grid 6.0
 
 
-**Team Name:** dubeyajitesh07  
+**Team Name:** piedPipers
 **Track Name:** Robotics Challenge  
 **College/University:** Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai  
 **Date:** 6th December 2024  
